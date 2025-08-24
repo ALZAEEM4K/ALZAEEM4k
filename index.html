@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الزعيم أنس — الموقع الرسمي الكبير</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- خلفية جزيئات -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- شريط علوي -->
+  <header class="site-header" id="top">
+    <div class="container">
+      <a class="brand" href="#home" aria-label="الزعيم أنس">الزعيم أنس</a>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+        <a href="#home" class="nav-link active">الرئيسية</a>
+        <a href="#about" class="nav-link">عني</a>
+        <a href="#services" class="nav-link">الخدمات</a>
+        <a href="#education" class="nav-link">التعليم</a>
+        <a href="#portfolio" class="nav-link">المعرض</a>
+        <a href="#pricing" class="nav-link">الأسعار</a>
+        <a href="#blog" class="nav-link">المدونة</a>
+        <a href="#faq" class="nav-link">الأسئلة</a>
+        <a href="#contact" class="nav-link">تواصل</a>
+      </nav>
+      <div class="header-cta">
+        <button class="theme-toggle" id="themeToggle" aria-label="تبديل المظهر">🌗</button>
+        <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- هيرو -->
+  <section id="home" class="hero section">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1 class="title xl glow">أنا أنس أحمد — الزعيم</h1>
+        <p class="lead">قوة، هيبة، تفاصيل ملكية. ببني مواقع سريعة، أنيقة، مؤثرة… وكل زر فيها بيشتغل.</p>
+        <div class="cta">
+          <a href="#services" class="btn btn-gold">شاهد خدماتي</a>
+          <a href="#contact" class="btn btn-outline">تواصل الآن</a>
+        </div>
+        <div class="quick-contacts">
+          <a class="q-link" target="_blank" href="https://wa.me/201066472268">واتساب</a>
+          <a class="q-link" target="_blank" href="https://t.me/V_X_Z_Z">تليجرام</a>
+          <a class="q-link" target="_blank" href="https://www.facebook.com/ALZAEEM.4K">فيسبوك</a>
+        </div>
+      </div>
+      <aside class="hero-card card">
+        <h3>مختصر قوي</h3>
+        <ul class="facts">
+          <li>واجهات وتجربة مستخدم</li>
+          <li>أمن سيبراني وهاردننج</li>
+          <li>شبكات وبنى تحتية</li>
+          <li>تسويق رقمي مدفوع وSEO</li>
+        </ul>
+        <div class="badges">
+          <span class="badge">سرعة</span>
+          <span class="badge">أداء</span>
+          <span class="badge">جمال</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- عني -->
+  <section id="about" class="about section">
+    <div class="container two-col">
+      <div class="card reveal">
+        <h2 class="title">من أنا؟</h2>
+        <p>أنا الزعيم أنس—نتيجة ثابتة كل مرة. بدمج بين التصميم الأنيق، البرمجة النظيفة، والأمان العالي. بحوّل الفكرة لمنتج قوي يُحترم من أول نظرة.</p>
+        <p>بحب أشارك معرفتي: برمجة، شبكات، أمن، وتسويق. هنا هتلاقي مكتبة تعليمية كبيرة وأمثلة عملية.</p>
+        <div class="skills-grid">
+          <div class="skill"><span>HTML/CSS</span><div class="bar"><i style="width:95%"></i></div></div>
+          <div class="skill"><span>JavaScript</span><div class="bar"><i style="width:92%"></i></div></div>
+          <div class="skill"><span>Cyber Security</span><div class="bar"><i style="width:88%"></i></div></div>
+          <div class="skill"><span>Networks</span><div class="bar"><i style="width:86%"></i></div></div>
+          <div class="skill"><span>SEO/Marketing</span><div class="bar"><i style="width:84%"></i></div></div>
+        </div>
+      </div>
+      <div class="metrics card reveal">
+        <div class="metric">
+          <span class="num" data-target="7">0</span>
+          <span class="label">سنوات تعلّم</span>
+        </div>
+        <div class="metric">
+          <span class="num" data-target="60">0</span>
+          <span class="label">مشروع تجريبي</span>
+        </div>
+        <div class="metric">
+          <span class="num" data-target="99">0</span>
+          <span class="label">رضا العملاء %</span>
+        </div>
+        <div class="metric">
+          <span class="num" data-target="24">0</span>
+          <span class="label">دروس في الشهر</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الخدمات -->
+  <section id="services" class="services section">
+    <div class="container">
+      <h2 class="title center">الخدمات</h2>
+      <p class="lead center">اختار الخدمة، وأنا أضمن لك التنفيذ بإتقان وبدون وجع دماغ.</p>
+      <div class="cards-3">
+        <article class="service card reveal">
+          <h3>تصميم واجهات</h3>
+          <p>تصميمات متجاوبة، نظيفة، وسريعة التحميل.</p>
+          <ul class="bullets">
+            <li>نظام ألوان وهوية</li>
+            <li>UI/UX محسّن</li>
+            <li>تهيئة SEO</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">اطلب الآن</a>
+        </article>
+        <article class="service card reveal">
+          <h3>مواقع تعريفية</h3>
+          <p>لانديج متكامل يحوّل الزائر لعميل.</p>
+          <ul class="bullets">
+            <li>CTA قوية</li>
+            <li>تحليلات وتتبع</li>
+            <li>تكامل سوشيال</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">اطلب الآن</a>
+        </article>
+        <article class="service card reveal">
+          <h3>تحسين الأداء</h3>
+          <p>ضغط صور، كاشينج، Lazy-load، و Lighthouse 90+.</p>
+          <ul class="bullets">
+            <li>قياسات سريعة</li>
+            <li>أداء ثابت</li>
+            <li>كود نظيف</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">اطلب الآن</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- التعليم -->
+  <section id="education" class="education section">
+    <div class="container">
+      <h2 class="title center">المعرفة والتعليم — موسوعة الزعيم</h2>
+      <div class="edu-tabs">
+        <button class="tab active" data-tab="prog">البرمجة</button>
+        <button class="tab" data-tab="sec">الأمن السيبراني</button>
+        <button class="tab" data-tab="net">الشبكات</button>
+        <button class="tab" data-tab="mkt">التسويق الرقمي</button>
+      </div>
+
+      <div class="tab-panels">
+        <!-- برمجة -->
+        <div class="panel show" id="tab-prog">
+          <div class="cards-3">
+            <article class="card reveal">
+              <h3>HTML & CSS</h3>
+              <p>أساس الويب: بنية + تنسيق، أفضل ممارسات الدلالات والأكسِسِبِلِتي.</p>
+              <ul class="bullets">
+                <li>Flex & Grid</li>
+                <li>Responsive</li>
+                <li>Accessibility</li>
+              </ul>
+              <a class="btn btn-gold" href="#blog">اقرأ المزيد</a>
+            </article>
+            <article class="card reveal">
+              <h3>JavaScript متقدم</h3>
+              <p>DOM، Events، Async، APIs، وأفضل أنماط الكود.</p>
+              <ul class="bullets">
+                <li>Modules</li>
+                <li>Fetch/Async</li>
+                <li>Patterns</li>
+              </ul>
+              <a class="btn btn-gold" href="#blog">اقرأ المزيد</a>
+            </article>
+            <article class="card reveal">
+              <h3>Python أساسيات</h3>
+              <p>أساسيات بايثون للمهمات السريعة والأتمتة.</p>
+              <ul class="bullets">
+                <li>Scripts</li>
+                <li>Web Scraping</li>
+                <li>Automation</li>
+              </ul>
+              <a class="btn btn-gold" href="#blog">اقرأ المزيد</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- أمن -->
+        <div class="panel" id="tab-sec">
+          <div class="cards-3">
+            <article class="card reveal">
+              <h3>مبادئ الأمان</h3>
+              <p>تعلم التشفير، التصريح، الحد من الهجمات الشائعة (XSS/CSRF).</p>
+              <ul class="bullets">
+                <li>TLS/HTTPS</li>
+                <li>Input Sanitization</li>
+                <li>OWASP Top 10</li>
+              </ul>
+              <a class="btn btn-gold" href="#blog">اقرأ المزيد</a>
+            </article>
+            <article class="card reveal">
+              <h3>الهاكر الأخلاقي</h3>
+              <p>اختبار اختراق قانوني لتحسين دفاعاتك.</p>
+              <ul class="bullets">
+                <li>Recon & Scanning</li>
+                <li>Exploitation Basics</li>
+                <li>Reporting</li>
+              </ul>
+              <a class="btn btn-gold" href="#blog">اقرأ المزيد</a>
+            </article>
+            <article class="card reveal">
+              <h3>تأمين الويب</h3>
+              <p>هاردننج السيرفر وتحديثات آمنة وإدارة أسرار.</p>
+              <ul class="bullets">
+                <li>Headers</li>
+                <li>Rate Limit</li>
+                <li>WAF Basics</li>
+              </ul>
+              <a class="btn btn-gold" href="#blog">اقرأ المزيد</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- شبكات -->
+        <div class="panel" id="tab-net">
+          <div class="cards-3">
+            <article class="card reveal">
+              <h3>أساسيات الشبكات</h3>
+              <p>OSI، TCP/IP، عنوانة IP، DNS، DHCP.</p>
+              <ul class="bullets">
+                <li>Routing</li>
+                <li>Switching</li>
+                <li>Subnetting</li>
+              </ul>
+              <a class="btn btn-gold" href="#blog">اقرأ المزيد</a>
+            </article>
+            <article class="card reveal">
+              <h3>VPN وFirewall</h3>
+              <p>أنفاق آمنة وسياسات حماية ذكية.</p>
+              <ul class="bullets">
+                <li>Site-to-Site</li>
+                <li>Remote Access</li>
+                <li>Rules & NAT</li>
+              </ul>
+              <a class="btn btn-gold" href="#blog">اقرأ المزيد</a>
+            </article>
+            <article class="card reveal">
+              <h3>مراقبة الشبكات</h3>
+              <p>تحليل الترافيك وتنبيهات الأعطال.</p>
+              <ul class="bullets">
+                <li>SNMP</li>
+                <li>Logs</li>
+                <li>Dashboards</li>
+              </ul>
+              <a class="btn btn-gold" href="#blog">اقرأ المزيد</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- تسويق -->
+        <div class="panel" id="tab-mkt">
+          <div class="cards-3">
+            <article class="card reveal">
+              <h3>SEO باحتراف</h3>
+              <p>بنية سليمة، كلمات مفتاحية، وسرعة تقيس.</p>
+              <ul class="bullets">
+                <li>On-Page</li>
+                <li>Technical</li>
+                <li>Backlinks</li>
+              </ul>
+              <a class="btn btn-gold" href="#blog">اقرأ المزيد</a>
+            </article>
+            <article class="card reveal">
+              <h3>إعلانات مدفوعة</h3>
+              <p>Google/Facebook Ads بتحويلات فعلية.</p>
+              <ul class="bullets">
+                <li>CTR & CPC</li>
+                <li>Remarketing</li>
+                <li>Funnels</li>
+              </ul>
+              <a class="btn btn-gold" href="#blog">اقرأ المزيد</a>
+            </article>
+            <article class="card reveal">
+              <h3>المحتوى الذكي</h3>
+              <p>محتوى يقنع ويبيع بدون مبالغة.</p>
+              <ul class="bullets">
+                <li>Storytelling</li>
+                <li>Formats</li>
+                <li>Analytics</li>
+              </ul>
+              <a class="btn btn-gold" href="#blog">اقرأ المزيد</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- المعرض -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <h2 class="title center">المعرض — أعمال مختارة</h2>
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">الكل</button>
+        <button class="chip" data-filter="ui">واجهات</button>
+        <button class="chip" data-filter="sec">أمن</button>
+        <button class="chip" data-filter="net">شبكات</button>
+      </div>
+      <div class="gallery">
+        <figure class="g-item ui reveal"><img src="https://picsum.photos/seed/ui1/600/400" alt="واجهة 1"><figcaption>واجهة تفاعلية</figcaption></figure>
+        <figure class="g-item sec reveal"><img src="https://picsum.photos/seed/sec2/600/400" alt="أمن 1"><figcaption>تأمين تطبيق</figcaption></figure>
+        <figure class="g-item net reveal"><img src="https://picsum.photos/seed/net3/600/400" alt="شبكات 1"><figcaption>شبكة مكتب</figcaption></figure>
+        <figure class="g-item ui reveal"><img src="https://picsum.photos/seed/ui4/600/400" alt="واجهة 2"><figcaption>Landing Page</figcaption></figure>
+        <figure class="g-item sec reveal"><img src="https://picsum.photos/seed/sec5/600/400" alt="أمن 2"><figcaption>هاردننج سيرفر</figcaption></figure>
+        <figure class="g-item net reveal"><img src="https://picsum.photos/seed/net6/600/400" alt="شبكات 2"><figcaption>VPN للشركة</figcaption></figure>
+      </div>
+      <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lbClose" aria-label="إغلاق">×</button>
+        <img id="lbImg" alt="عرض مكبّر" />
+        <p id="lbCap"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- الأسعار -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <h2 class="title center">الخطط والأسعار</h2>
+      <div class="cards-3">
+        <article class="price card reveal">
+          <h3>أساسي</h3>
+          <p class="price-num">$99</p>
+          <ul class="bullets">
+            <li>صفحة واحدة</li>
+            <li>سرعة جيدة</li>
+            <li>تسليم سريع</li>
+          </ul>
+          <a href="#contact" class="btn btn-gold">ابدأ</a>
+        </article>
+        <article class="price card reveal popular">
+          <span class="ribbon">الأكثر طلبًا</span>
+          <h3>احترافي</h3>
+          <p class="price-num">$299</p>
+          <ul class="bullets">
+            <li>3–5 صفحات</li>
+            <li>SEO + تتبع</li>
+            <li>دعم شهر</li>
+          </ul>
+          <a href="#contact" class="btn btn-gold">ابدأ</a>
+        </article>
+        <article class="price card reveal">
+          <h3>شركة</h3>
+          <p class="price-num">$699</p>
+          <ul class="bullets">
+            <li>موقع كامل</li>
+            <li>أداء وهاردننج</li>
+            <li>دعم 3 أشهر</li>
+          </ul>
+          <a href="#contact" class="btn btn-gold">ابدأ</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- المدونة -->
+  <section id="blog" class="section">
+    <div class="container">
+      <h2 class="title center">المدونة والمقالات</h2>
+      <div class="blog-toolbar">
+        <input id="blogSearch" class="input" placeholder="ابحث في المقالات…" />
+        <div class="tags">
+          <button class="chip active" data-tag="all">الكل</button>
+          <button class="chip" data-tag="prog">برمجة</button>
+          <button class="chip" data-tag="sec">أمن</button>
+          <button class="chip" data-tag="net">شبكات</button>
+          <button class="chip" data-tag="mkt">تسويق</button>
+        </div>
+      </div>
+      <div class="blog-grid" id="blogList">
+        <article class="post card reveal" data-tags="prog">
+          <h3>كيف تبدأ البرمجة؟</h3>
+          <p>خريطة طريق عملية من الصفر حتى أول مشروع.</p>
+          <a href="#" class="btn btn-outline read-more" data-full="ابدأ بـ HTML/CSS ثم JavaScript…">اقرأ المزيد</a>
+        </article>
+        <article class="post card reveal" data-tags="sec">
+          <h3>أساسيات الأمن السيبراني</h3>
+          <p>مفاهيم لا غنى عنها لحماية مشاريعك.</p>
+          <a href="#" class="btn btn-outline read-more" data-full="ابدأ بتأمين المدخلات، استخدم HTTPS، طبق سياسة كلمات مرور قوية…">اقرأ المزيد</a>
+        </article>
+        <article class="post card reveal" data-tags="net">
+          <h3>إعداد شبكة منزلية</h3>
+          <p>خطوات لضبط راوتر، DNS، و Wi-Fi آمن.</p>
+          <a href="#" class="btn btn-outline read-more" data-full="اختَر كلمة مرور قوية، فعل WPA3 إن أمكن، حدّث الفيرموير بانتظام…">اقرأ المزيد</a>
+        </article>
+        <article class="post card reveal" data-tags="mkt">
+          <h3>SEO للمبتدئين</h3>
+          <p>حيل بسيطة ترفع ترتيبك بسرعة.</p>
+          <a href="#" class="btn btn-outline read-more" data-full="العنوان والوصف، عناوين H1/H2، صور مضغوطة، روابط داخلية…">اقرأ المزيد</a>
+        </article>
+      </div>
+      <dialog id="postDialog">
+        <h3 id="dlgTitle"></h3>
+        <p id="dlgBody"></p>
+        <button id="dlgClose" class="btn">إغلاق</button>
+      </dialog>
+    </div>
+  </section>
+
+  <!-- الأسئلة الشائعة -->
+  <section id="faq" class="section">
+    <div class="container">
+      <h2 class="title center">الأسئلة الشائعة</h2>
+      <div class="accordion">
+        <details class="card reveal">
+          <summary>هل الموقع متجاوب على كل الشاشات؟</summary>
+          <p>أيوه، التصميم Mobile-First ومتجاوب بالكامل.</p>
+        </details>
+        <details class="card reveal">
+          <summary>هل أقدر أطلب تعديلات بعد التسليم؟</summary>
+          <p>في باقة الاحترافي والشركة فيه فترة دعم لتعديلات معقولة.</p>
+        </details>
+        <details class="card reveal">
+          <summary>هل نموذج التواصل آمن؟</summary>
+          <p>البيانات بتتبعت مباشرة لبوت تيليجرام الخاص بيك بدون تخزين على السيرفر.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- تواصل -->
+  <section id="contact" class="section">
+    <div class="container contact-grid">
+      <div class="card reveal">
+        <h2 class="title">أرسل رسالة — تيليجرام بوت</h2>
+        <form id="contactForm" class="form" autocomplete="off">
+          <div class="field">
+            <label for="name">الاسم</label>
+            <input id="name" type="text" name="name" required placeholder="اسمك الكامل" />
+          </div>
+          <div class="field">
+            <label for="email">البريد</label>
+            <input id="email" type="email" name="email" required placeholder="example@mail.com" />
+          </div>
+          <div class="field">
+            <label for="message">الرسالة</label>
+            <textarea id="message" name="message" rows="6" required placeholder="اكتب رسالتك هنا"></textarea>
+          </div>
+          <div class="form-row">
+            <label class="checkbox"><input type="checkbox" id="copyMe" /> أرسل نسخة لبريدي</label>
+            <button class="btn btn-gold big" type="submit">إرسال</button>
+          </div>
+          <p id="formStatus" class="status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="alt-contacts">
+          <button class="btn btn-outline" id="copyEmail" data-email="anas@example.com">نسخ بريدي</button>
+          <a class="btn" target="_blank" href="https://wa.me/201066472268">واتساب</a>
+          <a class="btn" target="_blank" href="https://t.me/V_X_Z_Z">تليجرام</a>
+        </div>
+      </div>
+
+      <aside class="card reveal">
+        <h3 class="title">معلومات سريعة</h3>
+        <ul class="info-list">
+          <li><span>الموقع:</span> أونلاين — عن بعد</li>
+          <li><span>العمل:</span> مشاريع ومهام</li>
+          <li><span>الرد:</span> خلال ساعات العمل</li>
+          <li><span>الاسم:</span> أنس — الزعيم</li>
+          <li><span>الهاتف:</span> 01066472268</li>
+          <li><span>فيسبوك:</span> <a href="https://www.facebook.com/ALZAEEM.4K" target="_blank">ALZAEEM.4K</a></li>
+          <li><span>تليجرام:</span> <a href="https://t.me/V_X_Z_Z" target="_blank">@V_X_Z_Z</a></li>
+        </ul>
+        <div class="map-embed">
+          <!-- خريطة توضيحية ثابتة -->
+          <img src="https://maps.locationiq.com/v3/staticmap?key=pk.eyJ1IjoiZXhhbXBsZSIsImEiOiJja2w2OXI0NnIwMDAwMnZwM2hzZzR2dGJtIn0&center=30.0444,31.2357&zoom=11&size=600x300&format=png&markers=icon:small-red-cutout|30.0444,31.2357" alt="خريطة تقريبية" />
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- فوتر -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>الزعيم أنس</h4>
+        <p>قوة، هيبة، تفاصيل ملكية.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">الرئيسية</a>
+        <a href="#about">عني</a>
+        <a href="#services">الخدمات</a>
+        <a href="#education">التعليم</a>
+        <a href="#portfolio">المعرض</a>
+        <a href="#blog">المدونة</a>
+        <a href="#faq">الأسئلة</a>
+        <a href="#contact">تواصل</a>
+      </div>
+      <div class="social">
+        <a href="https://www.facebook.com/ALZAEEM.4K" target="_blank" aria-label="Facebook">فيسبوك</a>
+        <a href="https://t.me/V_X_Z_Z" target="_blank" aria-label="Telegram">تليجرام</a>
+        <a href="https://wa.me/201066472268" target="_blank" aria-label="WhatsApp">واتساب</a>
+      </div>
+    </div>
+    <button id="backTop" class="back-top" aria-label="العودة للأعلى">↑</button>
+    <p class="copy">© 2025 جميع الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>
